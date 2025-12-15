@@ -1,0 +1,12 @@
+{
+    "agents": [
+        "cursor",
+        "windsurf"
+    ],
+    "editors": [
+        "cursor",
+        "vscode",
+        "windsurf"
+    ],
+    "guidelines": []
+}

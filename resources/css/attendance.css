@@ -1,0 +1,8 @@
+/**
+ * Attendance progress bar styles
+ * Dynamic widths are applied via JavaScript using data-width attribute
+ */
+.attendance-bar {
+    width: 0%;
+    transition: width 0.3s ease-in-out;
+}

@@ -1,0 +1,6 @@
+1. Add routes for floor1 and floor2 client logins plus JSON endpoints for polling.
+2. Implement controllers for login/auth, session start/end, and timer sync for both floors (no billing for bootcamp).
+3. Build Blade pages and Vite JS for login UIs (cyber café themed, responsive, no inline JS/CSS), wire to polling/dashboard updates.
+4. Add JSON endpoints for supervisor active sessions; ensure manager/supervisor dashboards consume polling.
+5. Add heartbeat/billing locking logic in controllers (in progress).
+6. Add generating password on 
